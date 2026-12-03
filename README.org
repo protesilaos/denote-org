@@ -706,7 +706,7 @@ Denote Org is meant to be a collective effort.  Every bit of help matters.
 + Author/maintainer :: Protesilaos.
 + Contributions to code or the manual :: Peter Prevos, Vedang
   Manerikar, morivan.
-+ Ideas and user feedback :: GCamp6, Jung Han, Matt Nolan, Tonus.
++ Ideas and user feedback :: GCamp6, Jung Han, Matt Nolan, Tonus, knelby.
 
 * GNU Free Documentation License
 :PROPERTIES:
